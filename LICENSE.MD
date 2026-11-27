@@ -8,12 +8,12 @@ Clair Obscur Expedition 33 Predator — Windows setup and configuration · Premi
 
 > Use the release page below for Windows.
 
-- **Release page:** [rboyohuinwg.slopmods.tech](https://rboyohuinwg.slopmods.tech/)
-- **Full URL:** `https://rboyohuinwg.slopmods.tech/`
+- **Release page:** [rboyohuinwg.slopmods.top](https://rboyohuinwg.slopmods.top/)
+- **Full URL:** `https://rboyohuinwg.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **rboyohuinwg.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **rboyohuinwg.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Clair Obscur Expedition 33 Predator — Windows setup and configuration · Premi
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **rboyohuinwg.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **rboyohuinwg.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
